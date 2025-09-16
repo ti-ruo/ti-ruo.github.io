@@ -17,6 +17,7 @@ import {containerStyle, fullPageBackgroundStyle} from './styles/styles';
 // React components
 import { Route, Routes } from 'react-router-dom';
 import Thoughts from './pages/thoughts';
+import Portfolio from './pages/portfolio';
 // open in new tab use '_blank' in target, else use '_self'
 // use MUI library
 // https://mui.com/core
@@ -37,6 +38,7 @@ function App() {
             <Route path="/thoughts" Component={Thoughts} />
             <Route path="/about" Component={About} />
             <Route path="/gallery" Component={Gallery} />
+            <Route path="/portfolio" Component={Portfolio} />
             <Route path="/gallery/east_coast" Component={EastCoast} />
             <Route path="/gallery/cali" Component={Cali} />
             <Route path="/gallery/mid_west" Component={Mid_west} />
@@ -44,7 +46,7 @@ function App() {
           </Routes>
         </div>
       </div>
-      <footer>Sorry, nowthing down here!</footer>
+      <footer>Sorry, nothing down here!</footer>
     </div>
   );
 }

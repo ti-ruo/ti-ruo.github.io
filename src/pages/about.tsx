@@ -23,14 +23,14 @@ function About(){
                 
                 <Stack direction="column" spacing={1} alignItems={'center'}>
                     <h1>Hello and Welcome!</h1>
-                    <p>This is the personal website for Tiruo.</p>
+                    <p>This is Tiruo.</p>
                     <p>Building in progress...</p>
                     <Stack direction="row" spacing={1} alignItems={'center'}>
                     
                         <IconButton 
                             size='large' 
                             aria-label="gitHub"
-                            href = 'https://github.com/Sakirty'
+                            href = 'https://github.com/ti-ruo'
                             target="_blank"
                             sx={{ color: 'white' }}
                         >
@@ -39,7 +39,7 @@ function About(){
                         <IconButton 
                             size='large' 
                             aria-label="LinkedIn"
-                            href = 'https://www.linkedin.com/in/tiruo-y-7a8b64159/'
+                            href = 'https://www.linkedin.com/in/tiruo/'
                             target="_blank"
                             sx={{ color: 'white' }}
                         >

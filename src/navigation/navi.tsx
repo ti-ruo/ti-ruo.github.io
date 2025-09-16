@@ -10,7 +10,7 @@ import Button from '@mui/material/Button';
 import MenuItem from '@mui/material/MenuItem';
 import MenuIcon from '@mui/icons-material/Menu';
 
-const pages = ['Home', 'Thoughts', 'Gallery', 'About'];
+const pages = ['Home', 'Thoughts', 'Gallery', 'Portfolio','About'];
 
 function ResponsiveAppBar() {
   const [anchorElNav, setAnchorElNav] = React.useState<null | HTMLElement>(null);
@@ -30,6 +30,8 @@ function ResponsiveAppBar() {
         setHrefPage('/#/gallery')
     }else if (page === 'Thoughts'){
         setHrefPage('/#/Thoughts')
+    }else if (page === 'Portfolio'){
+        setHrefPage('/#/Portfolio')
     }
   },[]);
 
