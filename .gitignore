@@ -34,3 +34,5 @@ build/static/js/main.04b769a8.js.map
 build/static/js/main.04b769a8.js.LICENSE.txt
 build/static/js/main.04b769a8.js
 build/index.html
+*.pack
+/node_modules/.cache/default-development
